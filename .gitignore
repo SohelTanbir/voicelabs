@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Environment
+.env.local
+frontend/.env.local
+
+# Build output
+frontend/.next/
+frontend/out/
+
+# Piper binary + all downloaded artifacts (engine/)
+engine/piper
+engine/piper.exe
+engine/espeak-ng
+engine/piper_phonemize
+engine/*.dll
+engine/*.dylib
+engine/*.so
+engine/*.ort
+engine/pkgconfig/
+engine/espeak-ng-data/
+engine/libonnxruntime*
+
+# Voice models (large binary files)
+engine/models/*.onnx
+engine/models/*.onnx.json
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "name": "voicelabs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "setup": "node setup.js",
+    "install:frontend": "cd frontend && npm install"
+  }
+}
